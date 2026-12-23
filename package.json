@@ -5,6 +5,7 @@
   "version": "0.3.0",
   "publisher": "local-dev",
   "private": true,
+  "license": "MIT",
   "repository": { "type": "git", "url": "https://github.com/Saksham6395/branch-compare.git" },
   "engines": { "vscode": "^1.90.0" },
   "categories": ["SCM Providers"],

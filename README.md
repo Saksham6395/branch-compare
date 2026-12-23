@@ -88,3 +88,7 @@ npx @vscode/vsce package     # creates the .vsix file
 ```
 
 Found a bug? [Open an issue](https://github.com/Saksham6395/branch-compare/issues).
+
+## License
+
+[MIT](LICENSE)
