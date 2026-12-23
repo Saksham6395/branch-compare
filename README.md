@@ -16,18 +16,34 @@ The extension has been tested in Cursor on macOS. It has not yet been tested in 
 
 ## Install
 
+Choose one of these three methods. To install directly, run the commands for your editor in a terminal.
+
+### 1. Cursor
+
+```bash
+curl -LO https://github.com/Saksham6395/branch-compare/releases/download/v0.3.0/branch-compare-0.3.0.vsix
+cursor --install-extension branch-compare-0.3.0.vsix
+```
+
+### 2. VS Code
+
+```bash
+curl -LO https://github.com/Saksham6395/branch-compare/releases/download/v0.3.0/branch-compare-0.3.0.vsix
+code --install-extension branch-compare-0.3.0.vsix
+```
+
+### 3. Manual
+
 1. Open the [latest release](https://github.com/Saksham6395/branch-compare/releases/latest) and download the
    `.vsix` file under **Assets**.
 2. In Cursor or VS Code, open the Command Palette (`Cmd+Shift+P` on macOS, `Ctrl+Shift+P` on Windows and Linux).
 3. Run **Extensions: Install from VSIX...** and choose the downloaded file.
-4. Run **Developer: Reload Window** from the Command Palette.
 
-To install from a terminal instead, run one of these in the download folder:
+After any method, run **Developer: Reload Window** from the Command Palette.
 
-```bash
-cursor --install-extension branch-compare-0.3.0.vsix   # Cursor
-code --install-extension branch-compare-0.3.0.vsix     # VS Code
-```
+If the terminal says `command not found` for `cursor` or `code` on macOS, open the Command Palette in that editor,
+run **Shell Command: Install 'cursor' command** (in VS Code: **Shell Command: Install 'code' command in PATH**),
+and open a new terminal. You can also use the manual method. In Windows PowerShell, type `curl.exe` instead of `curl`.
 
 To update, install the `.vsix` file of a newer release in the same way.
 
