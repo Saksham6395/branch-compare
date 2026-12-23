@@ -1,9 +1,9 @@
-# Branch Compare
+# Compare Local with Branch
 
 A side bar extension for Cursor and VS Code. It shows how your local files differ from any branch or open
 pull request you choose, and lets you tick off each file as you review it.
 
-A normal pull request view always compares with the pull request's own base branch. Branch Compare is not tied
+A normal pull request view always compares with the pull request's own base branch. Compare Local with Branch is not tied
 to a pull request: you choose what your local files are compared with.
 
 ## What you need
@@ -21,15 +21,15 @@ Choose one of these three methods. To install directly, run the commands for you
 ### 1. Cursor
 
 ```bash
-curl -LO https://github.com/Saksham6395/branch-compare/releases/download/v0.3.0/branch-compare-0.3.0.vsix
-cursor --install-extension branch-compare-0.3.0.vsix
+curl -LO https://github.com/Saksham6395/branch-compare/releases/download/v0.3.1/compare-local-with-branch-0.3.1.vsix
+cursor --install-extension compare-local-with-branch-0.3.1.vsix
 ```
 
 ### 2. VS Code
 
 ```bash
-curl -LO https://github.com/Saksham6395/branch-compare/releases/download/v0.3.0/branch-compare-0.3.0.vsix
-code --install-extension branch-compare-0.3.0.vsix
+curl -LO https://github.com/Saksham6395/branch-compare/releases/download/v0.3.1/compare-local-with-branch-0.3.1.vsix
+code --install-extension compare-local-with-branch-0.3.1.vsix
 ```
 
 ### 3. Manual
@@ -50,7 +50,7 @@ To update, install the `.vsix` file of a newer release in the same way.
 ## Use
 
 1. Open a folder that is a Git repository.
-2. Open **Branch Compare** in the side bar. If you do not see it, run **View: Show Branch Compare** from the
+2. Open **Compare Local with Branch** in the side bar. If you do not see it, run **View: Show Compare Local with Branch** from the
    Command Palette.
 3. Press the branch icon at the top of the view and pick a branch or an open pull request. The choice is
    remembered for each workspace.

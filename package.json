@@ -1,9 +1,9 @@
 {
-  "name": "branch-compare",
-  "displayName": "Branch Compare",
+  "name": "compare-local-with-branch",
+  "displayName": "Compare Local with Branch",
   "description": "Review your local changes against any branch or pull request you choose.",
-  "version": "0.3.0",
-  "publisher": "local-dev",
+  "version": "0.3.1",
+  "publisher": "saksham6395",
   "private": true,
   "license": "MIT",
   "repository": { "type": "git", "url": "https://github.com/Saksham6395/branch-compare.git" },
@@ -17,7 +17,7 @@
   "scripts": { "test": "node --test test/git.test.js" },
   "contributes": {
     "viewsContainers": {
-      "activitybar": [{ "id": "branchCompare", "title": "Branch Compare", "icon": "$(diff)" }]
+      "activitybar": [{ "id": "branchCompare", "title": "Compare Local with Branch", "icon": "$(diff)" }]
     },
     "views": {
       "branchCompare": [{ "id": "branchCompare.files", "name": "Changes", "icon": "$(diff)" }]
@@ -26,9 +26,9 @@
       { "view": "branchCompare.files", "contents": "Compare your local files with any branch or pull request.\n[Select Branch or Pull Request](command:branchCompare.selectBase)" }
     ],
     "commands": [
-      { "command": "branchCompare.selectBase", "title": "Select Branch or Pull Request", "category": "Branch Compare", "icon": "$(git-branch)" },
-      { "command": "branchCompare.refresh", "title": "Refresh", "category": "Branch Compare", "icon": "$(refresh)" },
-      { "command": "branchCompare.openDiff", "title": "Open Diff", "category": "Branch Compare" }
+      { "command": "branchCompare.selectBase", "title": "Select Branch or Pull Request", "category": "Compare Local with Branch", "icon": "$(git-branch)" },
+      { "command": "branchCompare.refresh", "title": "Refresh", "category": "Compare Local with Branch", "icon": "$(refresh)" },
+      { "command": "branchCompare.openDiff", "title": "Open Diff", "category": "Compare Local with Branch" }
     ],
     "menus": {
       "commandPalette": [{ "command": "branchCompare.openDiff", "when": "false" }],
@@ -38,7 +38,7 @@
       ]
     },
     "configuration": {
-      "title": "Branch Compare",
+      "title": "Compare Local with Branch",
       "properties": {
         "branchCompare.defaultBase": {
           "type": "string",

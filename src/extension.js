@@ -117,7 +117,7 @@ class BranchCompare {
   }
 
   async selectBase() {
-    if (!this.repo) { vscode.window.showWarningMessage('Branch Compare: no git repository is open.'); return; }
+    if (!this.repo) { vscode.window.showWarningMessage('Compare Local with Branch: no git repository is open.'); return; }
     const pick = await vscode.window.showQuickPick(this.targets(), {
       placeHolder: 'Compare local files with a branch or pull request', matchOnDescription: true,
     });
@@ -148,7 +148,7 @@ class BranchCompare {
       );
       await this.setBase({ ref, label: `PR #${pr.number}` });
     } catch (err) {
-      vscode.window.showErrorMessage(`Branch Compare: could not download PR #${pr.number}: ${err.message}`);
+      vscode.window.showErrorMessage(`Compare Local with Branch: could not download PR #${pr.number}: ${err.message}`);
     }
   }
 
