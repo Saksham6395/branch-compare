@@ -1,0 +1,51 @@
+{
+  "name": "branch-compare",
+  "displayName": "Branch Compare",
+  "description": "Review your local changes against any branch or pull request you choose.",
+  "version": "0.3.0",
+  "publisher": "local-dev",
+  "private": true,
+  "repository": { "type": "git", "url": "https://github.com/Saksham6395/branch-compare.git" },
+  "engines": { "vscode": "^1.90.0" },
+  "categories": ["SCM Providers"],
+  "keywords": ["git", "diff", "compare", "branch", "pull request"],
+  "main": "./src/extension.js",
+  "activationEvents": [],
+  "extensionDependencies": ["vscode.git"],
+  "capabilities": { "untrustedWorkspaces": { "supported": false }, "virtualWorkspaces": false },
+  "scripts": { "test": "node --test test/git.test.js" },
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [{ "id": "branchCompare", "title": "Branch Compare", "icon": "$(diff)" }]
+    },
+    "views": {
+      "branchCompare": [{ "id": "branchCompare.files", "name": "Changes", "icon": "$(diff)" }]
+    },
+    "viewsWelcome": [
+      { "view": "branchCompare.files", "contents": "Compare your local files with any branch or pull request.\n[Select Branch or Pull Request](command:branchCompare.selectBase)" }
+    ],
+    "commands": [
+      { "command": "branchCompare.selectBase", "title": "Select Branch or Pull Request", "category": "Branch Compare", "icon": "$(git-branch)" },
+      { "command": "branchCompare.refresh", "title": "Refresh", "category": "Branch Compare", "icon": "$(refresh)" },
+      { "command": "branchCompare.openDiff", "title": "Open Diff", "category": "Branch Compare" }
+    ],
+    "menus": {
+      "commandPalette": [{ "command": "branchCompare.openDiff", "when": "false" }],
+      "view/title": [
+        { "command": "branchCompare.selectBase", "when": "view == branchCompare.files", "group": "navigation@1" },
+        { "command": "branchCompare.refresh", "when": "view == branchCompare.files", "group": "navigation@2" }
+      ]
+    },
+    "configuration": {
+      "title": "Branch Compare",
+      "properties": {
+        "branchCompare.defaultBase": {
+          "type": "string",
+          "default": "",
+          "scope": "resource",
+          "description": "Branch to compare your local files with, for example origin/staging. A branch or pull request picked in the view wins over this. Empty means the default branch of origin."
+        }
+      }
+    }
+  }
+}
