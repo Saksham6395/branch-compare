@@ -1,5 +1,8 @@
 # Compare Local with Branch
 
+> **A simple way to compare your local changes with any branch on GitHub.** Pick a branch or an open pull
+> request, see every file that differs, and tick off each one as you review it.
+
 A side bar extension for Cursor and VS Code. It shows how your local files differ from any branch or open
 pull request you choose, and lets you tick off each file as you review it.
 
@@ -16,23 +19,28 @@ The extension has been tested in Cursor on macOS. It has not yet been tested in 
 
 ## Install
 
-Choose one of these three methods. To install directly, run the commands for your editor in a terminal.
+### From the Extensions section (Cursor)
 
-### 1. Cursor
+1. Open **Extensions** in Cursor and search for `saksham6395.compare-local-with-branch`.
+2. Press **Install**.
 
-```bash
-curl -LO https://github.com/Saksham6395/branch-compare/releases/download/v0.3.1/compare-local-with-branch-0.3.1.vsix
-cursor --install-extension compare-local-with-branch-0.3.1.vsix
-```
+It is not in the VS Code Marketplace yet. For VS Code, use one of the methods below.
 
-### 2. VS Code
+### From a terminal: Cursor
 
 ```bash
-curl -LO https://github.com/Saksham6395/branch-compare/releases/download/v0.3.1/compare-local-with-branch-0.3.1.vsix
-code --install-extension compare-local-with-branch-0.3.1.vsix
+curl -LO https://github.com/Saksham6395/branch-compare/releases/download/v0.3.2/compare-local-with-branch-0.3.2.vsix
+cursor --install-extension compare-local-with-branch-0.3.2.vsix
 ```
 
-### 3. Manual
+### From a terminal: VS Code
+
+```bash
+curl -LO https://github.com/Saksham6395/branch-compare/releases/download/v0.3.2/compare-local-with-branch-0.3.2.vsix
+code --install-extension compare-local-with-branch-0.3.2.vsix
+```
+
+### Manual
 
 1. Open the [latest release](https://github.com/Saksham6395/branch-compare/releases/latest) and download the
    `.vsix` file under **Assets**.
@@ -45,7 +53,7 @@ If the terminal says `command not found` for `cursor` or `code` on macOS, open t
 run **Shell Command: Install 'cursor' command** (in VS Code: **Shell Command: Install 'code' command in PATH**),
 and open a new terminal. You can also use the manual method. In Windows PowerShell, type `curl.exe` instead of `curl`.
 
-To update, install the `.vsix` file of a newer release in the same way.
+To update a copy installed from a file, install the `.vsix` file of a newer release in the same way.
 
 ## Use
 
@@ -56,6 +64,12 @@ To update, install the `.vsix` file of a newer release in the same way.
    remembered for each workspace.
 4. Click a file to open its diff.
 5. Tick the box of a file when you have reviewed it. Tick a folder to mark every file in it.
+
+![Where to click: 1 opens the view, 2 picks a branch, 3 ticks a folder, 4 ticks a file, 5 opens a diff](images/how-to-use.png)
+
+The branch icon (2) opens a list of branches and open pull requests:
+
+![List of branches to compare with](images/pick-branch.png)
 
 The top of the view shows how many files you have viewed, and how many commits you are ahead and behind.
 A tick is cleared when the diff of that file changes.

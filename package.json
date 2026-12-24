@@ -2,7 +2,7 @@
   "name": "compare-local-with-branch",
   "displayName": "Compare Local with Branch",
   "description": "Review your local changes against any branch or pull request you choose.",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "publisher": "saksham6395",
   "private": true,
   "license": "MIT",
